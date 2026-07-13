@@ -1,5 +1,5 @@
 import React from "react";
-import { Download, Award, GraduationCap, Briefcase, Mail, Phone, MapPin, CheckCircle, ExternalLink } from "lucide-react";
+import { Download, Award, Mail, Phone, MapPin } from "lucide-react";
 
 export default function ResumePrintable() {
   const triggerPrint = () => {

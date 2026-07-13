@@ -4,24 +4,13 @@
  */
 
 import React, { useState } from "react";
-import { motion } from "motion/react";
 import { 
-  Terminal as TerminalIcon, 
-  User, 
-  Award, 
   Sparkles, 
-  Code, 
-  Database, 
-  GraduationCap, 
-  Mail, 
-  FileText, 
   ExternalLink,
   ChevronRight,
   Cpu,
   Bookmark,
-  Compass,
-  Github,
-  Globe
+  Github
 } from "lucide-react";
 
 // Import custom modular components

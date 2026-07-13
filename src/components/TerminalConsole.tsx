@@ -1,6 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Terminal, ArrowRight, CornerDownLeft, Trash2, Cpu, Sparkles } from "lucide-react";
-import { motion } from "motion/react";
+import { Terminal, ArrowRight, CornerDownLeft, Cpu, Sparkles } from "lucide-react";
 import { TerminalLine } from "../types";
 
 export default function TerminalConsole() {

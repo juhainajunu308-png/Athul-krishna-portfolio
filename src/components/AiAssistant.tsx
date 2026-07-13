@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Send, Sparkles, MessageSquareCode, BadgeAlert, Plus, RotateCcw } from "lucide-react";
+import { Send, Sparkles, MessageSquareCode, BadgeAlert, RotateCcw } from "lucide-react";
 import { ChatMessage } from "../types";
 
 export default function AiAssistant() {
