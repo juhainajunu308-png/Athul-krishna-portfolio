@@ -1,0 +1,6 @@
+{
+  "name": "Athul Krishnan Portfolio",
+  "description": "A professional 2026 tech-themed portfolio website for Athul Krishnan, an MSc Computer Science graduate and Lab Demonstrator, featuring a Glassmorphism Bento Grid, an interactive developer terminal, and an AI profile assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
