@@ -122,7 +122,7 @@ export default function AiAssistant() {
               <span className="text-sm font-bold tracking-tight text-purple-100">Athul AI Representative</span>
               <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-purple-950/70 text-purple-300 border border-purple-800/40 uppercase tracking-widest">Active</span>
             </div>
-            <span className="text-xs text-gray-400 font-light">Gemini 3.5 Virtual Port</span>
+            <span className="text-xs text-gray-400 font-light">Gemini 2.5 Virtual Port</span>
           </div>
         </div>
 

@@ -106,9 +106,9 @@ app.post("/api/chat", async (req, res) => {
         }))
       : [];
 
-    // Call Gemini API 3.5-flash
+    // Call Gemini API 2.5-flash
     const response = await ai.models.generateContent({
-      model: "gemini-3.5-flash",
+      model: "gemini-2.5-flash",
       contents: [
         ...formattedHistory,
         { role: "user", parts: [{ text: message }] }
